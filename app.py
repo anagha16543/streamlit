@@ -1,6 +1,9 @@
 import streamlit as st
 st.title("my first streamlit app")
 
-name=st.text_input("enter ur name")
+age.number_input("enter ur age")
 if st.button("submit"):
-  st.write(f"Hello,{name}")
+  if age>=18:
+    st.success("you are eligible to vote")
+  else:
+    st.write("sorry you are not eligible")
